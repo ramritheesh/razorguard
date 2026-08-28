@@ -1,0 +1,9 @@
+{
+    "threshold": 0.18,
+    "false_positive_cost": 20,
+    "false_negative_cost": 500,
+    "precision": 0.325,
+    "recall": 0.6190476190476191,
+    "f1": 0.4262295081967213,
+    "roc_auc": 0.9055457573976092
+}
